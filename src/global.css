@@ -1,0 +1,9 @@
+html, body, #root {
+  background: #000;
+  height: 100%;
+  margin: 0;
+}
+
+#root {
+  display: flex;
+}
