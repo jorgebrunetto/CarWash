@@ -1,70 +1,33 @@
-<p align="center">
-  <a href="#">
-    <img src="https://github.com/jorgebrunetto/CarWash/blob/master/site/img/logo.png" alt="Carwash Logo" width=72 height=72>
-  </a>
+# Aurea
 
-  <h3 align="center">Carwash</h3>
+Aplicativo de banco digital em React Native (Expo) para iOS, Android e web. O fluxo de abertura de conta segue as telas de onboarding enviadas: celular, OTP, notificações, país, e-mail, senha de 6 dígitos, data de nascimento, nacionalidade, documentos, domicílio fiscal, CPF, finalidade, perfil, amigos e vencimento da fatura.
 
-  <p align="center">
-    Developement Carwash System, for post-graduated degree of software engineering.
-    <br>
-    <br>
-    <a href="#">Site</a>
-    ·
-    <a href="https://github.com/jorgebrunetto/CarWash/tree/master/api#documentação">API Documentation</a>
-  </p>
-</p>
+## Stack
 
-<br>
+- Expo SDK 57 + Expo Router
+- TypeScript
+- Persistência local com AsyncStorage
 
-## Menu
-- [Quick Start](#quick-start)
+## Como rodar
 
-## Quick start
-
-Several quick start options are available:
-
-- Clone the repo: `git clone https://github.com/jorgebrunetto/app/CarWash.git`
-- Install with dependency [npm](https://www.npmjs.com/): `npm install`
-- Starting project: `npm start`
-- [Clone or Download](https://github.com/jorgebrunetto/CarWash/archive/master.zip)
-
-## Status
-
-- v1.0.0.1
-
-## What's included
-
-```
-api/
-site/
-app/
-  assets/
-  └── img/
-  components/
-  └── AppTabNavigator/
-
+```bash
+npm install
+npx expo start
 ```
 
-## Creators
+- `i` — iOS Simulator
+- `a` — Android emulator / Expo Go
+- `w` — web (útil para revisar o fluxo no navegador)
 
-**Jorge Brunetto**
+## Fluxo funcional
 
-- <https://twitter.com/>
-- <https://github.com/>
+1. Cadastro completo com PIN de 6 dígitos
+2. Home com saldo, Pix, depósito, câmbio e cartões
+3. Contas em BRL, USD e EUR
+4. Compra/venda de cripto (cotação simulada)
+5. Pagamento de boleto
+6. Aurea Points
+7. Tela de desbloqueio por PIN nas próximas sessões
+8. Configurações para bloquear o app ou apagar os dados e recomeçar
 
-**Luiz**
-
-- <https://twitter.com/>
-- <https://github.com/>
-
-
-**Juan Munhoz**
-
-- <https://twitter.com/>
-- <https://github.com/>
-
-
-## Copyright and license
-
-Code and documentation copyright 2011-2018 the CarWash. Code released under the MIT License.
+Esta é a base do produto. Os saldos e o KYC são simulados no dispositivo para você evoluir a integração bancária real depois.
